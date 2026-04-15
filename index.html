@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Visit Rwanda | Land of a Thousand Hills</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav id="navbar">
+  <div class="nav-container">
+    <a href="#home" class="nav-logo">
+      <span class="logo-icon">🦍</span>
+      <span>Visit<strong>Rwanda</strong></span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#services" class="nav-link">Experiences</a></li>
+      <li><a href="#gallery" class="nav-link">Gallery</a></li>
+      <li><a href="#blog" class="nav-link">News</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button id="themeToggle" class="theme-btn" title="Toggle dark/light mode">☀️</button>
+      <a href="#contact" class="btn-book">Book Now</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== HOME ===== -->
+<section id="home" class="hero">
+  <div class="hero-slides">
+    <div class="slide active" style="background-image:url(images/elepha.jpg)"></div>
+    <div class="slide" style="background-image:url(images/highhills.jpg)"></div>
+    <div class="slide" style="background-image:url(images/dance.jpg)"></div>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">Welcome to Rwanda</p>
+    <h1 class="hero-title">Land of a<br/><em>Thousand Hills</em></h1>
+    <p class="hero-subtitle">Discover pristine gorilla sanctuaries, vibrant culture, and breathtaking landscapes in the Heart of Africa.</p>
+    <div class="hero-btns">
+      <a href="#services" class="btn-primary">Explore Experiences</a>
+      <a href="#gallery" class="btn-ghost">View Gallery</a>
+    </div>
+  </div>
+  <div class="slide-controls">
+    <button class="slide-btn" id="prevSlide">&#8592;</button>
+    <div class="slide-dots" id="slideDots">
+      <span class="dot active"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+    <button class="slide-btn" id="nextSlide">&#8594;</button>
+  </div>
+  <div class="hero-clock" id="heroClock"></div>
+</section>
+
+<!-- ===== STATS STRIP ===== -->
+<div class="stats-strip">
+  <div class="stat"><span class="stat-num">1,000+</span><span class="stat-label">Hills & Valleys</span></div>
+  <div class="stat"><span class="stat-num">700+</span><span class="stat-label">Mountain Gorillas</span></div>
+  <div class="stat"><span class="stat-num">250+</span><span class="stat-label">Bird Species</span></div>
+  <div class="stat"><span class="stat-num">5★</span><span class="stat-label">Tourism Award</span></div>
+</div>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="section about-section">
+  <div class="container about-grid">
+    <div class="about-images">
+      <img src="images/elepha.jpg" alt="Rwanda landscape" class="about-img-main"/>
+      <img src="images/gorilla.jpg" alt="Gorilla trekking" class="about-img-accent"/>
+      <div class="about-badge">Est. 1962<br/><small>Independence</small></div>
+    </div>
+    <div class="about-content">
+      <span class="section-tag">About Rwanda</span>
+      <h2 class="section-title">Africa's Most Inspiring Destination</h2>
+      <p>Rwanda, the "Land of a Thousand Hills," is a small but extraordinary country in Central Africa. Known for its remarkable recovery, stunning natural beauty, and commitment to conservation, Rwanda has become one of Africa's most celebrated destinations.</p>
+      <p>From tracking endangered mountain gorillas in Volcanoes National Park to exploring the shores of Lake Kivu, Rwanda offers authentic, transformative experiences for every traveler.</p>
+      <div class="about-highlights">
+        <div class="highlight"><span>🌿</span><p>World-class conservation efforts protecting mountain gorillas</p></div>
+        <div class="highlight"><span>🏙️</span><p>Kigali — one of Africa's cleanest and safest cities</p></div>
+        <div class="highlight"><span>🎭</span><p>Rich Intore dance traditions and vibrant arts scene</p></div>
+      </div>
+      <a href="#services" class="btn-primary">Discover More</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES / EXPERIENCES ===== -->
+<section id="services" class="section services-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">What We Offer</span>
+      <h2 class="section-title">Unforgettable Experiences</h2>
+      <p>Curated journeys that connect you with Rwanda's wild heart and warm culture.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card" onclick="openModal('gorilla')">
+        <div class="service-img" style="background-image:url(images/gorilla.jpg)"></div>
+        <div class="service-body">
+          <span class="service-icon">🦍</span>
+          <h3>Gorilla Trekking</h3>
+          <p>Trek through misty rainforests to encounter endangered mountain gorillas in their natural habitat at Volcanoes National Park.</p>
+          <div class="service-meta"><span>From $1,500/person</span><span>Full Day</span></div>
+          <button class="btn-learn">Learn More →</button>
+        </div>
+      </div>
+      <div class="service-card" onclick="openModal('safari')">
+        <div class="service-img" style="background-image:url('https://images.unsplash.com/photo-1504432842672-1a79f78e4084?w=600&q=80')"></div>
+        <div class="service-body">
+          <span class="service-icon">🦁</span>
+          <h3>Wildlife Safari</h3>
+          <p>Explore Akagera National Park, Rwanda's only savanna park, home to the Big Five: lions, elephants, rhinos, leopards & buffalos.</p>
+          <div class="service-meta"><span>From $200/person</span><span>2–3 Days</span></div>
+          <button class="btn-learn">Learn More →</button>
+        </div>
+      </div>
+      <div class="service-card" onclick="openModal('culture')">
+        <div class="service-img" style="background-image:url('https://images.unsplash.com/photo-1521651201144-634f700b36ef?w=600&q=80')"></div>
+        <div class="service-body">
+          <span class="service-icon">🎭</span>
+          <h3>Cultural Tours</h3>
+          <p>Immerse yourself in Rwandan traditions — visit local villages, witness Intore dances, and explore Kigali's thriving art scene.</p>
+          <div class="service-meta"><span>From $80/person</span><span>Half/Full Day</span></div>
+          <button class="btn-learn">Learn More →</button>
+        </div>
+      </div>
+      <div class="service-card" onclick="openModal('lake')">
+        <div class="service-img" style="background-image:url(images/lakekivu.jpg)"></div>
+        <div class="service-body">
+          <span class="service-icon">🌊</span>
+          <h3>Lake Kivu Retreat</h3>
+          <p>Relax on the shores of one of Africa's Great Lakes, kayak among fishing villages, or take a scenic boat cruise.</p>
+          <div class="service-meta"><span>From $150/person</span><span>Weekend</span></div>
+          <button class="btn-learn">Learn More →</button>
+        </div>
+      </div>
+      <div class="service-card" onclick="openModal('birds')">
+        <div class="service-img" style="background-image:url('https://images.unsplash.com/photo-1534567153574-2b12153a87f0?w=600&q=80')"></div>
+        <div class="service-body">
+          <span class="service-icon">🦜</span>
+          <h3>Giraffe</h3>
+          <p>Rwanda is home to 670+ bird species. Nyungwe Forest is a birdwatcher's paradise with rare Albertine Rift endemics.</p>
+          <div class="service-meta"><span>From $60/person</span><span>Half Day</span></div>
+          <button class="btn-learn">Learn More →</button>
+        </div>
+      </div>
+      <div class="service-card" onclick="openModal('city')">
+        <div class="service-img" style="background-image:url(images/kigalicity.jpg)"></div>
+        <div class="service-body">
+          <span class="service-icon">🏙️</span>
+          <h3>Kigali City Tour</h3>
+          <p>Discover Rwanda's vibrant capital — visit the Genocide Memorial, Kimironko Market, and enjoy the city's world-class restaurants.</p>
+          <div class="service-meta"><span>From $50/person</span><span>Half Day</span></div>
+          <button class="btn-learn">Learn More →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section id="gallery" class="section gallery-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Visual Journey</span>
+      <h2 class="section-title">Gallery</h2>
+      <p>A glimpse into Rwanda's extraordinary beauty.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item tall" style="background-image:url(images/gorilla.jpg)" onclick="openGalleryModal(this)"><div class="gallery-overlay"><span>Gorilla Trek</span></div></div>
+      <div class="gallery-item" style="background-image:url(images/dance.jpg)" onclick="openGalleryModal(this)"><div class="gallery-overlay"><span>Culture</span></div></div>
+      <div class="gallery-item" style="background-image:url('https://images.unsplash.com/photo-1504432842672-1a79f78e4084?w=600&q=80')" onclick="openGalleryModal(this)"><div class="gallery-overlay"><span>Wildlife Safari</span></div></div>
+      <div class="gallery-item wide" style="background-image:url(images/lakekivu.jpg)" onclick="openGalleryModal(this)"><div class="gallery-overlay"><span>Lake Kivu</span></div></div>
+      <div class="gallery-item" style="background-image:url('https://images.unsplash.com/photo-1534567153574-2b12153a87f0?w=600&q=80')" onclick="openGalleryModal(this)"><div class="gallery-overlay"><span>Bird Watching</span></div></div>
+      <div class="gallery-item" style="background-image:url(images/kigalicity.jpg)" onclick="openGalleryModal(this)"><div class="gallery-overlay"><span>Kigali City</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BLOG / NEWS ===== -->
+<section id="blog" class="section blog-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Latest News</span>
+      <h2 class="section-title">From Rwanda</h2>
+      <p>Stay updated with the latest from the heart of Africa.</p>
+    </div>
+    <div class="blog-grid">
+      <article class="blog-card featured">
+        <div class="blog-img" style="background-image:url(images/forest.jpg)"></div>
+        <div class="blog-body">
+          <span class="blog-tag">Conservation</span>
+          <h3>Rwanda's Gorilla Population Grows for 5th Consecutive Year</h3>
+          <p>Thanks to dedicated conservation efforts, the mountain gorilla population has increased to over 1,000 individuals — a remarkable success story.</p>
+          <div class="blog-meta"><span>📅 April 2026</span><span>5 min read</span></div>
+        </div>
+      </article>
+      <article class="blog-card">
+        <div class="blog-img" style="background-image:url(images/kigalicity.jpg)"></div>
+        <div class="blog-body">
+          <span class="blog-tag">Tourism</span>
+          <h3>Kigali Tops Africa's Most Visited Cities List</h3>
+          <p>The Rwandan capital receives global recognition for safety, cleanliness, and world-class hospitality infrastructure.</p>
+          <div class="blog-meta"><span>📅 March 2026</span><span>3 min read</span></div>
+        </div>
+      </article>
+      <article class="blog-card">
+        <div class="blog-img" style="background-image:url(images/dance.jpg)"></div>
+        <div class="blog-body">
+          <span class="blog-tag">Culture</span>
+          <h3>Rwanda's Umuganura Harvest Festival Returns Bigger Than Ever</h3>
+          <p>The traditional first fruits festival celebrates Rwandan heritage with dance, music, and local cuisine across all provinces.</p>
+          <div class="blog-meta"><span>📅 February 2026</span><span>4 min read</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="section contact-section">
+  <div class="container contact-grid">
+    <div class="contact-info">
+      <span class="section-tag">Get In Touch</span>
+      <h2 class="section-title">Plan Your Journey</h2>
+      <p>Ready to experience the magic of Rwanda? Our expert team is here to craft your perfect adventure.</p>
+      <div class="contact-details">
+        <div class="contact-item"><span>📍</span><p>KN 5 Rd, Kigali, Rwanda</p></div>
+        <div class="contact-item"><span>📞</span><p>+250 789 759 248</p></div>
+        <div class="contact-item"><span>✉️</span><p>info@visitrwanda.travel</p></div>
+        <div class="contact-item"><span>🕐</span><p>Mon–Fri: 8:00 AM – 6:00 PM (CAT)</p></div>
+      </div>
+      <div class="social-links">
+        <a href="#" class="social-btn">Facebook</a>
+        <a href="#" class="social-btn">Instagram</a>
+        <a href="#" class="social-btn">Twitter</a>
+      </div>
+    </div>
+    <div class="contact-form-wrap">
+      <form id="contactForm" novalidate>
+        <div class="form-group">
+          <label for="name">Full Name *</label>
+          <input type="text" id="name" name="name" placeholder="Your full name" required/>
+          <span class="error-msg" id="nameError"></span>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" name="email" placeholder="your@email.com" required/>
+          <span class="error-msg" id="emailError"></span>
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="+250 7XX XXX XXX"/>
+        </div>
+        <div class="form-group">
+          <label for="interest">Interest</label>
+          <select id="interest" name="interest">
+            <option value="">Select an experience</option>
+            <option>Gorilla Trekking</option>
+            <option>Wildlife Safari</option>
+            <option>Cultural Tours</option>
+            <option>Lake Kivu Retreat</option>
+            <option>Bird Watching</option>
+            <option>Kigali City Tour</option>
+            <option>Custom Package</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Message *</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us about your dream Rwanda experience..." required></textarea>
+          <span class="error-msg" id="messageError"></span>
+        </div>
+        <button type="submit" class="btn-primary btn-full">Send Message ✉️</button>
+        <div class="form-success" id="formSuccess">✅ Thank you! We'll be in touch within 24 hours.</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <div class="nav-logo"><span class="logo-icon">🦍</span><span>Visit<strong>Rwanda</strong></span></div>
+      <p>Crafting authentic African experiences since 2010. Your journey to the heart of Africa begins here.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Rwanda</a></li>
+        <li><a href="#services">Experiences</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Experiences</h4>
+      <ul>
+        <li><a href="#services">Gorilla Trekking</a></li>
+        <li><a href="#services">Wildlife Safari</a></li>
+        <li><a href="#services">Cultural Tours</a></li>
+        <li><a href="#services">Lake Kivu</a></li>
+        <li><a href="#services">Bird Watching</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Newsletter</h4>
+      <p>Get travel tips and exclusive deals.</p>
+      <div class="newsletter-form">
+        <input type="email" placeholder="your@email.com" id="newsletterEmail"/>
+        <button onclick="subscribeNewsletter()">Subscribe</button>
+      </div>
+      <div class="newsletter-msg" id="newsletterMsg"></div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Visit Rwanda Tourism. All rights reserved. | Designed with ❤️ for Rwanda</p>
+  </div>
+</footer>
+
+<!-- ===== MODALS ===== -->
+<!-- Service Modal -->
+<div id="serviceModal" class="modal-overlay" onclick="closeModal('serviceModal')">
+  <div class="modal-box" onclick="event.stopPropagation()">
+    <button class="modal-close" onclick="closeModal('serviceModal')">✕</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<!-- Gallery Modal -->
+<div id="galleryModal" class="modal-overlay" onclick="closeModal('galleryModal')">
+  <div class="modal-box gallery-modal-box" onclick="event.stopPropagation()">
+    <button class="modal-close" onclick="closeModal('galleryModal')">✕</button>
+    <img id="galleryModalImg" src="" alt="Gallery"/>
+    <p id="galleryModalCaption"></p>
+  </div>
+</div>
+
+<!-- Back to Top -->
+<button id="backToTop" class="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
